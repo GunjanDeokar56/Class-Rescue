@@ -1,0 +1,6 @@
+{
+  "name": "ClassRescue",
+  "description": "AI-powered smart timetable rescue system for colleges that detects disruptions, validates constraint-safe replacements, updates schedules, and generates student and faculty notices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
